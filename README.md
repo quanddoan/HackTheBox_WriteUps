@@ -12,4 +12,5 @@ Each writeup covers the investigation process, including the evidence examined, 
 - Log and event analysis
 - Network and browser forensics
 - Threat hunting and incident response
-
+### Malware Traffic Analysis:
+Writeups for network analysis exercises from [Malware Traffic Analysis](https://malware-traffic-analysis.net/), a site for sharing packet capture (pcap) files and malware samples.
